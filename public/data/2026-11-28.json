@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T07:22:02.449844+00:00",
+  "updatedAt": "2026-11-28T17:27:28.583422+00:00",
   "totalItems": 16,
   "categories": [
     "Tech",
@@ -101,6 +101,32 @@
   ],
   "items": [
     {
+      "id": "3987c4544cdf",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "description": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 28 Nov 2026 16:43:39 +0000",
+      "summary_vi": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling....",
+      "summary_en": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling....",
+      "score": 5
+    },
+    {
+      "id": "d3778604bcc7",
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "summary_vi": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models....",
+      "summary_en": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models....",
+      "score": 5
+    },
+    {
       "id": "4c9ff179b519",
       "title": "Nvidia hits pause on chip shipments to Southeast Asia",
       "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
@@ -176,32 +202,6 @@
       "publishedAt": "Wed, 25 Nov 2026 22:44:32 +0000",
       "summary_vi": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating....",
       "summary_en": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating....",
-      "score": 5
-    },
-    {
-      "id": "3155b4590a8d",
-      "title": "FCC approves SpaceX plan to put AI data centers in space",
-      "url": "https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/",
-      "description": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Wed, 25 Nov 2026 20:56:44 +0000",
-      "summary_vi": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they...",
-      "summary_en": "The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they...",
-      "score": 5
-    },
-    {
-      "id": "68617ed988fe",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "description": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Wed, 25 Nov 2026 20:03:27 +0000",
-      "summary_vi": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences....",
-      "summary_en": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences....",
       "score": 5
     },
     {
