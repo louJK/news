@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "updatedAt": "2026-11-28T17:27:28.583422+00:00",
+  "updatedAt": "2026-11-28T23:31:13.528483+00:00",
   "totalItems": 16,
   "categories": [
     "Tech",
@@ -101,6 +101,45 @@
   ],
   "items": [
     {
+      "id": "6ff4983a85a1",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 28 Nov 2026 22:28:01 +0000",
+      "summary_vi": "Sounds like SpaceX CEO Elon Musk was not happy when he found out....",
+      "summary_en": "Sounds like SpaceX CEO Elon Musk was not happy when he found out....",
+      "score": 5
+    },
+    {
+      "id": "68423e5cf564",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "summary_vi": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work....",
+      "summary_en": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work....",
+      "score": 5
+    },
+    {
+      "id": "e4d613bdad90",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "summary_vi": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own....",
+      "summary_en": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own....",
+      "score": 5
+    },
+    {
       "id": "3987c4544cdf",
       "title": "This new sports app is designed specifically for women’s sports",
       "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
@@ -163,45 +202,6 @@
       "publishedAt": "Thu, 26 Nov 2026 19:31:50 +0000",
       "summary_vi": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on th...",
       "summary_en": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on th...",
-      "score": 5
-    },
-    {
-      "id": "d7e3971f7f9b",
-      "title": "A month with the iPhone Duo has changed how I use my phone",
-      "url": "https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/",
-      "description": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 26 Nov 2026 17:00:00 +0000",
-      "summary_vi": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate....",
-      "summary_en": "From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate....",
-      "score": 5
-    },
-    {
-      "id": "ed1460477a26",
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "description": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 26 Nov 2026 16:00:00 +0000",
-      "summary_vi": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all...",
-      "summary_en": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all...",
-      "score": 5
-    },
-    {
-      "id": "bf17d49ef61f",
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "description": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Wed, 25 Nov 2026 22:44:32 +0000",
-      "summary_vi": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating....",
-      "summary_en": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating....",
       "score": 5
     },
     {
