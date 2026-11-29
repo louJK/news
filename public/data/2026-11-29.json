@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T06:54:52.268413+00:00",
+  "updatedAt": "2026-11-29T17:35:45.180484+00:00",
   "totalItems": 16,
   "categories": [
     "Tech",
@@ -101,6 +101,58 @@
   ],
   "items": [
     {
+      "id": "a3551a6786c9",
+      "title": "The Cadillac Vistiq is a luxuriously good deal, but maybe not for long",
+      "url": "https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/",
+      "description": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sun, 29 Nov 2026 17:35:00 +0000",
+      "summary_vi": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last....",
+      "summary_en": "The Cadillac Vistiq is an excellent luxury EV SUV with a surprisingly reasonable price tag. But that advantage may not last....",
+      "score": 5
+    },
+    {
+      "id": "b4c7211ea4b4",
+      "title": "TechCrunch Mobility: Uber and Nuro enter Waymo’s turf",
+      "url": "https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sun, 29 Nov 2026 17:06:00 +0000",
+      "summary_vi": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it....",
+      "summary_en": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it....",
+      "score": 5
+    },
+    {
+      "id": "fbd59acf27cc",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "description": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "summary_vi": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round....",
+      "summary_en": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round....",
+      "score": 5
+    },
+    {
+      "id": "6e44f5e62bf0",
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "description": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sun, 29 Nov 2026 15:04:15 +0000",
+      "summary_vi": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside ...",
+      "summary_en": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside ...",
+      "score": 5
+    },
+    {
       "id": "6ff4983a85a1",
       "title": "Iran reportedly used Starlink in military operations against U.S.",
       "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
@@ -150,58 +202,6 @@
       "publishedAt": "Sat, 28 Nov 2026 16:43:39 +0000",
       "summary_vi": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling....",
       "summary_en": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling....",
-      "score": 5
-    },
-    {
-      "id": "d3778604bcc7",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "summary_vi": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models....",
-      "summary_en": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models....",
-      "score": 5
-    },
-    {
-      "id": "4c9ff179b519",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "description": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 26 Nov 2026 20:03:54 +0000",
-      "summary_vi": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep ...",
-      "summary_en": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep ...",
-      "score": 5
-    },
-    {
-      "id": "17e6217a9137",
-      "title": "Is Alice Huang a spy or not?",
-      "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/",
-      "description": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 26 Nov 2026 20:00:00 +0000",
-      "summary_vi": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extram...",
-      "summary_en": "The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extram...",
-      "score": 5
-    },
-    {
-      "id": "cec1cc205576",
-      "title": "X finally gets parental controls after 20 years",
-      "url": "https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/",
-      "description": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 26 Nov 2026 19:31:50 +0000",
-      "summary_vi": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on th...",
-      "summary_en": "Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on th...",
       "score": 5
     },
     {
