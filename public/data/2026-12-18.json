@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updatedAt": "2026-12-18T09:20:53.806103+00:00",
+  "updatedAt": "2026-12-18T17:35:55.773484+00:00",
   "totalItems": 16,
   "categories": [
     "Tech",
@@ -101,10 +101,36 @@
   ],
   "items": [
     {
+      "id": "e3f820e82ab5",
+      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+      "description": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Fri, 18 Dec 2026 17:04:15 +0000",
+      "summary_vi": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing....",
+      "summary_en": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing....",
+      "score": 5
+    },
+    {
+      "id": "036af853acab",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "description": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "summary_vi": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing....",
+      "summary_en": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing....",
+      "score": 5
+    },
+    {
       "id": "aa114080021a",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "source": "techcrunch",
       "sourceName": "TechCrunch",
       "category": "Tech",
@@ -176,32 +202,6 @@
       "publishedAt": "Thu, 17 Dec 2026 20:58:38 +0000",
       "summary_vi": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its clai...",
       "summary_en": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its clai...",
-      "score": 5
-    },
-    {
-      "id": "f06ee808a040",
-      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "description": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 17 Dec 2026 20:52:29 +0000",
-      "summary_vi": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen...",
-      "summary_en": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen...",
-      "score": 5
-    },
-    {
-      "id": "18966823ae06",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "description": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 17 Dec 2026 19:55:41 +0000",
-      "summary_vi": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned location...",
-      "summary_en": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned location...",
       "score": 5
     },
     {
