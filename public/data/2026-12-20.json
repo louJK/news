@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "updatedAt": "2026-12-20T17:06:09.088736+00:00",
+  "updatedAt": "2026-12-20T21:21:56.890348+00:00",
   "totalItems": 16,
   "categories": [
     "Tech",
@@ -101,6 +101,45 @@
   ],
   "items": [
     {
+      "id": "938a0448a04e",
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "description": "The House could take up the bill on Monday.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "summary_vi": "The House could take up the bill on Monday....",
+      "summary_en": "The House could take up the bill on Monday....",
+      "score": 5
+    },
+    {
+      "id": "2375ad55599d",
+      "title": "The underrated pleasures of an internet radio",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sun, 20 Dec 2026 18:34:00 +0000",
+      "summary_vi": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide...",
+      "summary_en": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide...",
+      "score": 5
+    },
+    {
+      "id": "adaeaf42616b",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sun, 20 Dec 2026 17:26:34 +0000",
+      "summary_vi": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry....",
+      "summary_en": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry....",
+      "score": 5
+    },
+    {
       "id": "c75d6f11b430",
       "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
       "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
@@ -163,45 +202,6 @@
       "publishedAt": "Sat, 19 Dec 2026 20:05:57 +0000",
       "summary_vi": "Anthropic said, \"We expect this approach to be unpopular.\"...",
       "summary_en": "Anthropic said, \"We expect this approach to be unpopular.\"...",
-      "score": 5
-    },
-    {
-      "id": "5348290d7395",
-      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-      "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Sat, 19 Dec 2026 18:00:00 +0000",
-      "summary_vi": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store....",
-      "summary_en": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store....",
-      "score": 5
-    },
-    {
-      "id": "ebca58006e55",
-      "title": "The best gadgets to make traveling easier this holiday season",
-      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-      "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Sat, 19 Dec 2026 17:23:18 +0000",
-      "summary_vi": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journe...",
-      "summary_en": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journe...",
-      "score": 5
-    },
-    {
-      "id": "ff04b45ea3a4",
-      "title": "Cybersecurity leaders are not alright",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Sat, 19 Dec 2026 02:45:00 +0000",
-      "summary_vi": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and gover...",
-      "summary_en": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and gover...",
       "score": 5
     },
     {
