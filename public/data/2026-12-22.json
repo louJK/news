@@ -1,0 +1,312 @@
+{
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T06:20:29.616189+00:00",
+  "totalItems": 16,
+  "categories": [
+    "Tech",
+    "AI",
+    "Dev"
+  ],
+  "sources": [
+    {
+      "id": "hackernews",
+      "name": "Hacker News",
+      "category": "Tech"
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "category": "Tech"
+    },
+    {
+      "id": "theVerge",
+      "name": "The Verge",
+      "category": "Tech"
+    },
+    {
+      "id": "wired",
+      "name": "Wired",
+      "category": "Tech"
+    },
+    {
+      "id": "arstechnica",
+      "name": "Ars Technica",
+      "category": "Tech"
+    },
+    {
+      "id": "openai_blog",
+      "name": "OpenAI Blog",
+      "category": "AI"
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic Blog",
+      "category": "AI"
+    },
+    {
+      "id": "huggingface",
+      "name": "HuggingFace Blog",
+      "category": "AI"
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "category": "AI"
+    },
+    {
+      "id": "mit_ai",
+      "name": "MIT Technology Review AI",
+      "category": "AI"
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub Trending",
+      "category": "Dev"
+    },
+    {
+      "id": "devto",
+      "name": "Dev.to",
+      "category": "Dev"
+    },
+    {
+      "id": "lobsters",
+      "name": "Lobsters",
+      "category": "Dev"
+    },
+    {
+      "id": "r_machinelearning",
+      "name": "r/MachineLearning",
+      "category": "AI"
+    },
+    {
+      "id": "r_localllama",
+      "name": "r/LocalLLaMA",
+      "category": "AI"
+    },
+    {
+      "id": "r_comfyui",
+      "name": "r/comfyui",
+      "category": "AI"
+    },
+    {
+      "id": "r_aiart",
+      "name": "r/AIArt",
+      "category": "AI"
+    },
+    {
+      "id": "r_webdev",
+      "name": "r/webdev",
+      "category": "Dev"
+    }
+  ],
+  "items": [
+    {
+      "id": "5224544e093a",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "description": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Mon, 21 Dec 2026 21:55:48 +0000",
+      "summary_vi": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the cris...",
+      "summary_en": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the cris...",
+      "score": 5
+    },
+    {
+      "id": "70d01d6ab41d",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Mon, 21 Dec 2026 21:46:02 +0000",
+      "summary_vi": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel....",
+      "summary_en": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel....",
+      "score": 5
+    },
+    {
+      "id": "4ff1408e3682",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "description": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Mon, 21 Dec 2026 21:41:00 +0000",
+      "summary_vi": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliv...",
+      "summary_en": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliv...",
+      "score": 5
+    },
+    {
+      "id": "f6c8b31ce80c",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "description": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Mon, 21 Dec 2026 21:35:40 +0000",
+      "summary_vi": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly....",
+      "summary_en": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly....",
+      "score": 5
+    },
+    {
+      "id": "b51d5f95f9fe",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "description": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Mon, 21 Dec 2026 21:31:09 +0000",
+      "summary_vi": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles c...",
+      "summary_en": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles c...",
+      "score": 5
+    },
+    {
+      "id": "fcf6941f73a8",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Mon, 21 Dec 2026 20:14:47 +0000",
+      "summary_vi": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance....",
+      "summary_en": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance....",
+      "score": 5
+    },
+    {
+      "id": "6de10fd07aa2",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "description": "Pricing will remain the same for both models.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Mon, 21 Dec 2026 19:30:00 +0000",
+      "summary_vi": "Pricing will remain the same for both models....",
+      "summary_en": "Pricing will remain the same for both models....",
+      "score": 5
+    },
+    {
+      "id": "6f44616415be",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "description": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Mon, 21 Dec 2026 18:13:37 +0000",
+      "summary_vi": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slo...",
+      "summary_en": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slo...",
+      "score": 5
+    },
+    {
+      "id": "7b0d00980a43",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that&#8230;",
+      "source": "mit_ai",
+      "sourceName": "MIT Technology Review AI",
+      "category": "AI",
+      "publishedAt": "Mon, 21 Dec 2026 19:26:41 +0000",
+      "summary_vi": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Th...",
+      "summary_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. Last Th...",
+      "score": 5
+    },
+    {
+      "id": "f72073fbb012",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "description": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+      "source": "mit_ai",
+      "sourceName": "MIT Technology Review AI",
+      "category": "AI",
+      "publishedAt": "Thu, 17 Dec 2026 09:40:09 +0000",
+      "summary_vi": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems ...",
+      "summary_en": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems ...",
+      "score": 5
+    },
+    {
+      "id": "3987f4a3c60d",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "description": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.&#160; That&#8217;s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s&#8230;",
+      "source": "mit_ai",
+      "sourceName": "MIT Technology Review AI",
+      "category": "AI",
+      "publishedAt": "Wed, 16 Dec 2026 14:00:00 +0000",
+      "summary_vi": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the fi...",
+      "summary_en": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the fi...",
+      "score": 5
+    },
+    {
+      "id": "2d1e65c598c2",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "description": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping&#8230;",
+      "source": "mit_ai",
+      "sourceName": "MIT Technology Review AI",
+      "category": "AI",
+      "publishedAt": "Wed, 16 Dec 2026 13:30:00 +0000",
+      "summary_vi": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there wa...",
+      "summary_en": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there wa...",
+      "score": 5
+    },
+    {
+      "id": "331df55f125f",
+      "title": "Making data security an advantage in the AI era",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "description": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.&#8230;",
+      "source": "mit_ai",
+      "sourceName": "MIT Technology Review AI",
+      "category": "AI",
+      "publishedAt": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "summary_vi": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. B...",
+      "summary_en": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. B...",
+      "score": 5
+    },
+    {
+      "id": "3a2d72ea4c34",
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "description": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
+      "source": "mit_ai",
+      "sourceName": "MIT Technology Review AI",
+      "category": "AI",
+      "publishedAt": "Tue, 15 Dec 2026 08:24:23 +0000",
+      "summary_vi": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data...",
+      "summary_en": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data...",
+      "score": 5
+    },
+    {
+      "id": "462d659d4dc2",
+      "title": "We might be easier to clone than we think",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "description": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
+      "source": "mit_ai",
+      "sourceName": "MIT Technology Review AI",
+      "category": "AI",
+      "publishedAt": "Mon, 14 Dec 2026 18:07:49 +0000",
+      "summary_vi": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, ...",
+      "summary_en": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, ...",
+      "score": 5
+    },
+    {
+      "id": "1b9ca41ad256",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "description": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
+      "source": "mit_ai",
+      "sourceName": "MIT Technology Review AI",
+      "category": "AI",
+      "publishedAt": "Mon, 14 Dec 2026 10:00:00 +0000",
+      "summary_vi": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave o...",
+      "summary_en": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave o...",
+      "score": 5
+    }
+  ]
+}
