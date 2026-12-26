@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T09:38:52.673040+00:00",
+  "updatedAt": "2026-12-26T17:34:10.920956+00:00",
   "totalItems": 16,
   "categories": [
     "Tech",
@@ -101,6 +101,32 @@
   ],
   "items": [
     {
+      "id": "89b85f66fc9b",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 26 Dec 2026 16:00:00 +0000",
+      "summary_vi": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space S...",
+      "summary_en": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space S...",
+      "score": 5
+    },
+    {
+      "id": "5d13cb699708",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 26 Dec 2026 15:00:00 +0000",
+      "summary_vi": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean ener...",
+      "summary_en": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean ener...",
+      "score": 5
+    },
+    {
       "id": "a10fc8b41701",
       "title": "A look back at the European unicorns of 2026",
       "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
@@ -176,32 +202,6 @@
       "publishedAt": "Thu, 24 Dec 2026 15:40:17 +0000",
       "summary_vi": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online ha...",
       "summary_en": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online ha...",
-      "score": 5
-    },
-    {
-      "id": "92a407871bad",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "description": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 24 Dec 2026 15:00:00 +0000",
-      "summary_vi": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things....",
-      "summary_en": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things....",
-      "score": 5
-    },
-    {
-      "id": "3d04d1d6c5ec",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "description": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 24 Dec 2026 13:45:26 +0000",
-      "summary_vi": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings....",
-      "summary_en": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings....",
       "score": 5
     },
     {
