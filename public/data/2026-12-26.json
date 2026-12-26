@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updatedAt": "2026-12-26T17:34:10.920956+00:00",
+  "updatedAt": "2026-12-26T21:37:06.060581+00:00",
   "totalItems": 16,
   "categories": [
     "Tech",
@@ -101,6 +101,45 @@
   ],
   "items": [
     {
+      "id": "ddbd6ee56622",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "summary_vi": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the ...",
+      "summary_en": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the ...",
+      "score": 5
+    },
+    {
+      "id": "707131b048db",
+      "title": "It’s a tough time for influencers",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "description": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 26 Dec 2026 20:56:38 +0000",
+      "summary_vi": "There’s been a sharp downturn in the financial prospects for most influencers....",
+      "summary_en": "There’s been a sharp downturn in the financial prospects for most influencers....",
+      "score": 5
+    },
+    {
+      "id": "a31adae3e0f5",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "summary_vi": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a ...",
+      "summary_en": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a ...",
+      "score": 5
+    },
+    {
       "id": "89b85f66fc9b",
       "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
       "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
@@ -163,45 +202,6 @@
       "publishedAt": "Thu, 24 Dec 2026 22:32:42 +0000",
       "summary_vi": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization...",
       "summary_en": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization...",
-      "score": 5
-    },
-    {
-      "id": "8ec6c4b2d354",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "description": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 24 Dec 2026 16:38:02 +0000",
-      "summary_vi": "Maven Pet turns your pet's collar into a Fitbit with a chatbot....",
-      "summary_en": "Maven Pet turns your pet's collar into a Fitbit with a chatbot....",
-      "score": 5
-    },
-    {
-      "id": "92405b384c61",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "description": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 24 Dec 2026 16:01:28 +0000",
-      "summary_vi": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline....",
-      "summary_en": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline....",
-      "score": 5
-    },
-    {
-      "id": "26b7909490cb",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "description": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Thu, 24 Dec 2026 15:40:17 +0000",
-      "summary_vi": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online ha...",
-      "summary_en": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online ha...",
       "score": 5
     },
     {
