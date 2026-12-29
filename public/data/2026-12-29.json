@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updatedAt": "2026-12-29T17:03:03.350454+00:00",
+  "updatedAt": "2026-12-29T23:20:45.077741+00:00",
   "totalItems": 16,
   "categories": [
     "Tech",
@@ -101,6 +101,32 @@
   ],
   "items": [
     {
+      "id": "cc4d886dbbf7",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "description": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Tue, 29 Dec 2026 20:15:00 +0000",
+      "summary_vi": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive...",
+      "summary_en": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive...",
+      "score": 5
+    },
+    {
+      "id": "0ca2c7e3b876",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "description": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "category": "Tech",
+      "publishedAt": "Tue, 29 Dec 2026 19:44:30 +0000",
+      "summary_vi": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more peopl...",
+      "summary_en": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more peopl...",
+      "score": 5
+    },
+    {
       "id": "18436807aa53",
       "title": "Why nuclear startups are supersizing their small modular reactors",
       "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
@@ -176,32 +202,6 @@
       "publishedAt": "Mon, 28 Dec 2026 22:30:28 +0000",
       "summary_vi": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for peopl...",
       "summary_en": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for peopl...",
-      "score": 5
-    },
-    {
-      "id": "25bb7aaa7797",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Mon, 28 Dec 2026 21:27:00 +0000",
-      "summary_vi": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds....",
-      "summary_en": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds....",
-      "score": 5
-    },
-    {
-      "id": "28c6b3e37611",
-      "title": "Megaspeed now faces criminal charges in Singapore",
-      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-      "description": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
-      "source": "techcrunch",
-      "sourceName": "TechCrunch",
-      "category": "Tech",
-      "publishedAt": "Mon, 28 Dec 2026 21:24:37 +0000",
-      "summary_vi": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing...",
-      "summary_en": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing...",
       "score": 5
     },
     {
